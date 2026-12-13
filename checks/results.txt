@@ -1,0 +1,19 @@
+PASS addition
+PASS subtraction
+PASS multiplication
+PASS det A
+PASS det B
+PASS rectangular product
+PASS singular
+PASS row exchange
+PASS 1x1
+PASS incompatible addition: Размеры матриц должны совпадать.
+PASS incompatible multiplication: Столбцы A должны совпадать со строками B.
+PASS non-square determinant: Определитель требует квадратной матрицы.
+PASS ragged file: Строки разной длины.
+PASS invalid number: Неверное число: строка 1, столбец 2
+PASS empty file: Размер матрицы: от 1 до 100.
+PASS missing file: examples/missing.txt
+PASS overflow: Числовое переполнение при вычислении.
+PASS input unchanged
+18 checks passed.

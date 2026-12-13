@@ -1,0 +1,6 @@
+build/
+logs/
+lib/*.jar
+Matrix19.jar
+manifest.mf
+check-build/

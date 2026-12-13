@@ -1,0 +1,14 @@
+digraph G {
+ graph [rankdir=TB, bgcolor="white", pad=.2, nodesep=.35, ranksep=.55]; node [shape=record,fontname="DejaVu Sans",fontsize=11,color="#333333",style="filled",fillcolor="white"]; edge [fontname="DejaVu Sans",fontsize=9,color="#333333"];
+ L [label="{Launcher|+ main(args): void}"];
+ A [label="{MatrixApplication|- a, b: Matrix\l- stage: Stage\l- viewA, viewB, result: TextArea\l|+ start(stage): void\l+ stop(): void\l- load(first): void\l- calculate(operation): void\l- showError(message, error): void\l- clear(): void\l}"];
+ M [label="{Matrix|- data: double[][]\l+ LIMIT: int\l|+ Matrix(values)\l+ rows(): int\l+ columns(): int\l+ get(row, column): double\l+ copy(): double[][]\l}"];
+ O [label="{MatrixOperations|+ add(a,b): Matrix\l+ subtract(a,b): Matrix\l+ multiply(a,b): Matrix\l+ determinant(matrix): double\l- combine(a,b,sign): Matrix\l- pivotRow(a,k): int\l- eliminate(a,k): void\l- checked(value): double\l}"];
+ F [label="{MatrixFile|+ read(path): Matrix\l- parseRow(line,number): double[]\l}"];
+ T [label="{MatrixFormatter|+ format(matrix): String\l+ number(value): String\l}"];
+ L->A [style=dashed,label="запускает"];
+ A->M [label="хранит 0..2"];
+ A->O [style=dashed]; A->F [style=dashed]; A->T [style=dashed];
+ O->M [style=dashed]; F->M [style=dashed]; T->M [style=dashed];
+ {rank=same; O; F; T;}
+}
